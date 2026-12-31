@@ -26,6 +26,17 @@ Google Sans Flex с полной кириллицей. Кириллица мен
   <img src="images/glyphs.png" alt="Все буквы">
 </picture>
 
+## GSans Mono
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/mono-dark.png">
+  <img src="images/mono.png" alt="GSans Mono">
+</picture>
+
+Моноширинный, для кода, адресов и таблиц. Оси: `wght` 300–800, `ROND` 0–100, `slnt` −10–0.
+
+**[Скачать TTF](https://github.com/yzewe/gsans/raw/main/fonts/GSansMono.ttf)** · [WOFF2](https://github.com/yzewe/gsans/raw/main/fonts/GSansMono.woff2)
+
 ## Для сайта
 
 ```css

@@ -37,6 +37,17 @@ Google Sans Flex с полной кириллицей. Кириллица мен
 
 **[Скачать TTF](https://github.com/yzewe/gsans/raw/main/fonts/GSansMono.ttf)** · [WOFF2](https://github.com/yzewe/gsans/raw/main/fonts/GSansMono.woff2)
 
+## GSans Code
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/code-dark.png">
+  <img src="images/code.png" alt="GSans Code">
+</picture>
+
+Google Sans Code с кириллицей и настоящим курсивом. Оси: `wght` 300–800, `MONO` 0–1. Прямые формы букв в курсиве включает `ss02`.
+
+**[Скачать TTF](https://github.com/yzewe/gsans/raw/main/fonts/GSansCode.ttf)** · [курсив](https://github.com/yzewe/gsans/raw/main/fonts/GSansCode-Italic.ttf) · [WOFF2](https://github.com/yzewe/gsans/raw/main/fonts/GSansCode.woff2) · [курсив WOFF2](https://github.com/yzewe/gsans/raw/main/fonts/GSansCode-Italic.woff2)
+
 ## Для сайта
 
 ```css
@@ -59,4 +70,4 @@ h1 {
 
 [SIL Open Font License 1.1](OFL.txt). Кириллица © 2026 [yzewe](https://github.com/yzewe).
 
-Основа — [Google Sans Flex](https://github.com/googlefonts/googlesans-flex) © 2015 The Google Sans Flex Authors. Проект не связан с Google LLC. Google Sans — товарный знак Google LLC.
+Основа — [Google Sans Flex](https://github.com/googlefonts/googlesans-flex) © 2015 The Google Sans Flex Authors. Основа GSans Code — [Google Sans Code](https://github.com/googlefonts/googlesans-code) © 2025 The Google Sans Code Project Authors. Проект не связан с Google LLC. Google Sans — товарный знак Google LLC.
